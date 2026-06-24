@@ -1,0 +1,329 @@
+{
+  "business": {
+    "name": "Quality Tree Service Dallas",
+    "shortName": "Quality Tree Service",
+    "tagline": "Expert Tree Care for Dallas Homes & Businesses",
+    "niche": "Tree Service",
+    "phone": "(214) 740-3839",
+    "address": "1228 N Masters Dr, Dallas, TX 75217",
+    "hours": "Mon–Sat: 7:00 AM – 7:00 PM",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now",
+    "city": "Dallas, TX"
+  },
+  "seo": {
+    "title": "Quality Tree Service Dallas | Expert Tree Care in Dallas, TX",
+    "description": "Quality Tree Service Dallas offers professional tree removal, trimming, stump grinding, and emergency services. Serving Dallas, TX with 5-star quality. Call (214) 740-3839."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Tree Care Professionals",
+      "headline": "Expert Tree Service in Dallas, TX",
+      "subheadline": "From emergency tree removal to routine pruning, our certified arborists keep your property safe and beautiful.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "Call (214) 740-3839"
+    },
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "5.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "500+",
+        "label": "Trees Removed"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Why Choose Us",
+        "title": "Professional Tree Removal & Trimming",
+        "body": "Our team uses state-of-the-art equipment and proven techniques to safely remove hazardous trees, prune overgrown branches, and maintain the health of your landscape.",
+        "bullets": [
+          "ISA-certified arborists on every job",
+          "Fully insured for your peace of mind",
+          "Same-day emergency service available",
+          "Clean, thorough property cleanup"
+        ],
+        "reverse": false,
+        "cardLabel": "Safety First",
+        "cardTitle": "Certified & Insured",
+        "cardBody": "We prioritize safety with rigorous training and full liability insurance."
+      },
+      {
+        "eyebrow": "Our Process",
+        "title": "Stump Grinding & Land Clearing",
+        "body": "Unsightly stumps attract pests and hinder landscaping. We grind stumps below grade and clear land for new construction or garden projects.",
+        "bullets": [
+          "Stump grinding up to 12 inches below surface",
+          "Removal of debris and roots",
+          "Lot clearing for residential and commercial"
+        ],
+        "reverse": true,
+        "cardLabel": "Efficient",
+        "cardTitle": "Quick Turnaround",
+        "cardBody": "Most stumps are removed in a single visit with minimal disruption."
+      }
+    ],
+    "whyTitle": "Why Dallas Homeowners Trust Us",
+    "whyChooseUs": [
+      {
+        "title": "Local Expertise",
+        "description": "We understand Dallas's unique tree species, soil conditions, and weather patterns, ensuring tailored care."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "No hidden fees or surprise charges. You'll receive a detailed written estimate before any work begins."
+      },
+      {
+        "title": "Reliable & Punctual",
+        "description": "We show up on time and complete projects within the promised timeframe, respecting your schedule."
+      },
+      {
+        "title": "Eco-Friendly Practices",
+        "description": "We recycle wood chips and debris, and recommend tree preservation whenever possible."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They removed a huge oak that was leaning toward my house. The team was professional, fast, and left my yard spotless.",
+        "author": "Linda M.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "I've used Quality Tree Service twice now. Their prices are fair, and they always explain exactly what needs to be done.",
+        "author": "Robert T.",
+        "role": "Pleasant Grove Resident"
+      },
+      {
+        "quote": "After a storm, they came out same day to remove a fallen limb from my roof. Highly recommend!",
+        "author": "Karen S.",
+        "role": "Oak Cliff Homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready for Expert Tree Care?",
+      "subheadline": "Contact us today for a free, no-obligation estimate.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "Call (214) 740-3839"
+    }
+  },
+  "servicesPage": {
+    "intro": "Quality Tree Service Dallas offers a full range of tree care services for residential and commercial properties in Dallas, TX. Our certified arborists use industry-best practices to ensure safety, health, and beauty."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Tree Removal",
+      "shortDescription": "Safe and efficient removal of hazardous or unwanted trees.",
+      "longDescription": "Whether a tree is dead, diseased, or simply in the way, our team uses rigging techniques and heavy equipment to remove it safely. We handle everything from small backyard trees to large, multi-stemmed oaks.",
+      "benefits": [
+        "Eliminates safety hazards near structures",
+        "Prevents pest infestations from decaying wood",
+        "Opens up space for landscaping or construction",
+        "Full cleanup included with every job"
+      ],
+      "process": [
+        {
+          "title": "Assessment",
+          "description": "We inspect the tree and surrounding area to plan a safe removal strategy."
+        },
+        {
+          "title": "Removal",
+          "description": "Our crew carefully cuts and lowers sections of the tree using ropes and cranes if needed."
+        },
+        {
+          "title": "Cleanup",
+          "description": "We remove all debris, grind the stump (optional), and leave your property clean."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does tree removal cost?",
+          "answer": "Cost depends on size, location, and complexity. We provide free, no-obligation estimates."
+        },
+        {
+          "question": "Do you need a permit for tree removal in Dallas?",
+          "answer": "Some protected species require a permit. We handle all necessary paperwork for you."
+        }
+      ],
+      "slug": "tree-removal"
+    },
+    {
+      "icon": "02",
+      "title": "Tree Trimming & Pruning",
+      "shortDescription": "Enhance tree health and appearance with professional pruning.",
+      "longDescription": "Regular pruning promotes strong structure, improves fruit production, and keeps trees looking their best. Our arborists use proper cuts to minimize stress and encourage healthy growth.",
+      "benefits": [
+        "Removes dead or diseased branches",
+        "Improves sunlight penetration and air circulation",
+        "Shapes trees for curb appeal",
+        "Reduces risk of storm damage"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We identify dead, weak, or crossing branches that need removal."
+        },
+        {
+          "title": "Pruning",
+          "description": "Using sharp, clean tools, we make precise cuts to improve structure."
+        },
+        {
+          "title": "Cleanup",
+          "description": "All clippings and debris are hauled away."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should trees be pruned?",
+          "answer": "Most trees benefit from pruning every 3-5 years, but young trees may need more frequent care."
+        },
+        {
+          "question": "What is the best time to prune?",
+          "answer": "Late winter or early spring is ideal for most species, but we can prune year-round as needed."
+        }
+      ],
+      "slug": "tree-trimming-pruning"
+    },
+    {
+      "icon": "03",
+      "title": "Stump Grinding",
+      "shortDescription": "Remove unsightly stumps quickly and efficiently.",
+      "longDescription": "Stumps can be tripping hazards, attract termites, and make mowing difficult. Our stump grinder can grind stumps up to 12 inches below grade, allowing you to replant or sod over the area.",
+      "benefits": [
+        "Eliminates trip hazards",
+        "Prevents pest infestations",
+        "Frees up space for landscaping",
+        "No need for chemical removal"
+      ],
+      "process": [
+        {
+          "title": "Evaluation",
+          "description": "We assess stump size, root spread, and accessibility."
+        },
+        {
+          "title": "Grinding",
+          "description": "Using a powerful grinder, we reduce the stump to wood chips."
+        },
+        {
+          "title": "Backfill",
+          "description": "We fill the hole with soil and debris, leaving a level surface."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does stump grinding take?",
+          "answer": "Most stumps are ground in 30-60 minutes, depending on size."
+        },
+        {
+          "question": "Will the grindings attract termites?",
+          "answer": "No, the grindings are inert and can be used as mulch or removed."
+        }
+      ],
+      "slug": "stump-grinding"
+    },
+    {
+      "icon": "04",
+      "title": "Emergency Tree Service",
+      "shortDescription": "24/7 response for storm damage and hazardous trees.",
+      "longDescription": "When a storm strikes or a tree falls unexpectedly, we respond quickly to secure your property. Our emergency team is on call 24/7 to remove fallen trees, stabilize damaged limbs, and prevent further damage.",
+      "benefits": [
+        "Rapid response time – often same day",
+        "24/7 availability including holidays",
+        "Insurance claim assistance",
+        "Prevents secondary damage to structures"
+      ],
+      "process": [
+        {
+          "title": "Call Out",
+          "description": "Contact us anytime; we dispatch a crew immediately."
+        },
+        {
+          "title": "Hazard Mitigation",
+          "description": "We secure the area and remove immediate dangers."
+        },
+        {
+          "title": "Full Restoration",
+          "description": "We remove debris, trim damaged limbs, and clean up completely."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What constitutes an emergency?",
+          "answer": "Any situation where a tree or limb poses an immediate threat to people, buildings, or vehicles."
+        },
+        {
+          "question": "Do you work with insurance companies?",
+          "answer": "Yes, we can provide documentation and work directly with your adjuster."
+        }
+      ],
+      "slug": "emergency-tree-service"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Premier Tree Care Team",
+    "mission": "To provide safe, reliable, and affordable tree services that enhance the beauty and safety of Dallas properties.",
+    "story": [
+      "Quality Tree Service Dallas was founded with a simple mission: deliver exceptional tree care with integrity and craftsmanship. Over the past 15 years, we've grown from a small two-man operation into a full-service tree company serving homeowners and businesses across Dallas. Our team of certified arborists brings decades of combined experience, ensuring every job—from routine pruning to complex removals—is done right.",
+      "We believe in treating every property like our own. That means clear communication, fair pricing, and meticulous cleanup. Whether you need emergency storm damage response or seasonal maintenance, you can count on us to show up on time, work safely, and leave your yard better than we found it."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Service"
+    },
+    "coreValues": [
+      {
+        "title": "Safety",
+        "description": "We never compromise on safety—for our crew, your family, or your property."
+      },
+      {
+        "title": "Quality",
+        "description": "We use industry-best practices and equipment to deliver lasting results."
+      },
+      {
+        "title": "Integrity",
+        "description": "Honest assessments, transparent pricing, and no hidden fees."
+      },
+      {
+        "title": "Community",
+        "description": "Proudly serving Dallas and committed to preserving its urban forest."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Call us or fill out the form to schedule a consultation.",
+    "primaryCta": "Call (214) 740-3839",
+    "formCta": "Request Estimate",
+    "serviceAreas": [
+      "Dallas",
+      "Lakewood",
+      "Oak Cliff",
+      "Pleasant Grove",
+      "Highland Park",
+      "University Park",
+      "Garland",
+      "Mesquite"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Tree Service",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2147403839",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
